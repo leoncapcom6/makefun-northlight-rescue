@@ -1,0 +1,42 @@
+/* NORTHLIGHT RESCUE page shell: deep teal night, one centred stage. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04121c;
+  color: #cfe8f2;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 12px;
+  background:
+    radial-gradient(1100px 420px at 50% -8%, rgba(46, 160, 140, 0.28), transparent 62%),
+    linear-gradient(180deg, #06202f 0%, #04121c 55%, #020a11 100%);
+}
+
+#sky-canvas {
+  width: min(1280px, 98vw);
+  height: auto;
+  display: block;
+  border: 2px solid rgba(140, 220, 240, 0.35);
+  border-radius: 10px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65), 0 0 0 6px rgba(4, 24, 36, 0.8);
+  background: #07293c;
+  cursor: crosshair;
+}
+
+#controls-hint {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  color: #8fc3d6;
+  text-align: center;
+}
